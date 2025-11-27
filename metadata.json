@@ -1,0 +1,8 @@
+{
+  "name": "ReciclaYA",
+  "description": "An application to help users recycle correctly by identifying waste with AI, finding nearby recycling points, tracking progress, and providing a comprehensive recycling guide.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
